@@ -1,0 +1,153 @@
+﻿/* public/css/style.css */
+:root {
+    --fitopia-green: #2ea56b;
+    --fitopia-green-light: #e7f7ef;
+    --fitopia-blue: #3e6fa0;
+    --fitopia-blue-light: #e8f0f8;
+    --fitopia-red: #d9534f;
+    --fitopia-gray: #f4f6f8;
+    --fitopia-text-muted: #6c757d;
+}
+
+body.front-office {
+    background: var(--fitopia-gray);
+}
+
+body.back-office {
+    background: #f2f4f8;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.card {
+    border-radius: 0.9rem;
+    border: 0;
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.event-image {
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card-hover:hover .event-image {
+    transform: scale(1.03);
+}
+
+.event-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.event-desc {
+    color: var(--fitopia-text-muted);
+}
+
+.filter-panel {
+    background: var(--fitopia-blue-light);
+    border-radius: 0.9rem;
+    padding: 1rem;
+    box-shadow: 0 6px 18px rgba(62, 111, 160, 0.15);
+}
+
+.badge-soft {
+    padding: 0.4rem 0.6rem;
+    border-radius: 999px;
+}
+
+.badge-new {
+    background: var(--fitopia-green-light);
+    color: var(--fitopia-green);
+}
+
+.badge-full {
+    background: rgba(217, 83, 79, 0.15);
+    color: var(--fitopia-red);
+}
+
+.btn-fitopia {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-fitopia:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.icon-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--fitopia-text-muted);
+    font-size: 0.9rem;
+}
+
+.stat-card {
+    color: #fff;
+    border-radius: 1rem;
+}
+
+.stat-primary {
+    background: linear-gradient(120deg, #3e6fa0, #5b8ab7);
+}
+
+.stat-success {
+    background: linear-gradient(120deg, #2ea56b, #4bc08c);
+}
+
+.stat-danger {
+    background: linear-gradient(120deg, #d9534f, #e37773);
+}
+
+.table-actions .btn {
+    min-width: 110px;
+}
+
+.form-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.form-required::after {
+    content: " *";
+    color: var(--fitopia-red);
+}
+
+.page-loader {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1050;
+    transition: opacity 0.3s ease;
+}
+
+.page-loader.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    .event-title {
+        font-size: 1.1rem;
+    }
+
+    .filter-panel {
+        padding: 0.75rem;
+    }
+}
